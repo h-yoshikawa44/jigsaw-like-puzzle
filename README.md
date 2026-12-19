@@ -9,7 +9,7 @@
 
 ## 環境
 base
-- Node.js：26.13.1
+- Node.js：26.15.1
 - TypeScript：6.0.2
 - React：19.3.1
 
